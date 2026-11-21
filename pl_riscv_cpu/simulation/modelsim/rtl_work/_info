@@ -1,0 +1,539 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/simulation/modelsim
+vadder
+Z1 !s110 1792564100
+!i10b 1
+!s100 jXE67fZjiCj2W4l?`i:H?0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I<gVS3AfGd7Rl5fzTkdR1J1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1792563545
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/adder.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/adder.v
+!i122 15
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1792564100.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/adder.v|
+!i113 1
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components
+Z9 tCvgOpt 0
+valu
+R1
+!i10b 1
+!s100 mdhXJ0Q=2SGQPFD^Z3Qg@0
+R2
+Ih^k=A5OX7Eihdda0[jn[K3
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu.v
+!i122 14
+L0 6 52
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu.v|
+!i113 1
+R7
+R8
+R9
+valu_decoder
+Z10 !s110 1792564099
+!i10b 1
+!s100 0A0GW;RHLh4l@E^^USl`G2
+R2
+ImaFX@70U71bc`Uk<CSHhd1
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu_decoder.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu_decoder.v
+!i122 13
+L0 1 23
+R5
+r1
+!s85 0
+31
+Z11 !s108 1792564099.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu_decoder.v|
+!i113 1
+R7
+R8
+R9
+vbranching_unit
+Z12 !s110 1792564098
+!i10b 1
+!s100 D?YHEM3ZFJZDl[IbKAJKW1
+R2
+I[mGnTKKW=]?_@Q[Pb7h8P0
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/branching_unit.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/branching_unit.v
+!i122 4
+L0 4 19
+R5
+r1
+!s85 0
+31
+Z13 !s108 1792564098.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/branching_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/branching_unit.v|
+!i113 1
+R7
+R8
+R9
+vcontroller
+R10
+!i10b 1
+!s100 =a@^2^aXe[C_Uf8Tf^zN41
+R2
+ISaWEAFTmGg>9c`llY:KJG1
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v
+!i122 12
+L0 4 21
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v|
+!i113 1
+R7
+R8
+R9
+vdata_mem
+Z14 !s110 1792564097
+!i10b 1
+!s100 A_zWHbLOaLEQ]iU2A4Q_^1
+R2
+IEV5P7f5zO<C:7]LjTM?b82
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/data_mem.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/data_mem.v
+!i122 2
+L0 14 57
+R5
+r1
+!s85 0
+31
+Z15 !s108 1792564097.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/data_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/data_mem.v|
+!i113 1
+R7
+Z16 !s92 -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code
+R9
+vdatapath
+R10
+!i10b 1
+!s100 hlZziZA5<HP63oz8QXRca2
+R2
+IGh^8Qm^_b>T[JbB2b:Aza2
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v
+!i122 11
+L0 4 124
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v|
+!i113 1
+R7
+R8
+R9
+vhazard_unit
+R1
+!i10b 1
+!s100 3hS2>eF=56`WVSn[6^kW@3
+R2
+Ig1XCgSnHN:Qz^XaFBKoX31
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/hazard_unit.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/hazard_unit.v
+!i122 16
+L0 4 27
+R5
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/hazard_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/hazard_unit.v|
+!i113 1
+R7
+R8
+R9
+vimm_extend
+R10
+!i10b 1
+!s100 aO;;Ra:Ulk_`GKGF9H=^Y0
+R2
+I@ZG7DhH2L1PgNn7g0RFHk1
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/imm_extend.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/imm_extend.v
+!i122 10
+L0 2 23
+R5
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/imm_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/imm_extend.v|
+!i113 1
+R7
+R8
+R9
+vinstr_mem
+Z17 !s110 1792564102
+!i10b 1
+!s100 edU3X0aMQ1]cL11M;OEm01
+R2
+I81W2h_k;4;7]>P4Uf7MO;2
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v
+!i122 20
+L0 4 17
+R5
+r1
+!s85 0
+31
+!s108 1792564102.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v|
+!i113 1
+R7
+R16
+R9
+vmain_decoder
+R10
+!i10b 1
+!s100 S?Y7Qm[1XoH^7JJ>Rz;F83
+R2
+IZ8gV@jKJj`o7_d@IBRl7j3
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/main_decoder.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/main_decoder.v
+!i122 9
+L0 3 32
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/main_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/main_decoder.v|
+!i113 1
+R7
+R8
+R9
+vmux2
+R12
+!i10b 1
+!s100 O<Ld`3jD6QL?6PIEe_QAk1
+R2
+ILi:XF=jlJ[g`fKz:_@;IO0
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux2.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux2.v
+!i122 8
+Z18 L0 4 9
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux2.v|
+!i113 1
+R7
+R8
+R9
+vmux3
+R12
+!i10b 1
+!s100 fShz_RzH66YN6G@4dH?@Y3
+R2
+IAaHXePAMUD_ZVGBO06<O_2
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux3.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux3.v
+!i122 7
+R18
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux3.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux3.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_de
+Z19 !s110 1792564101
+!i10b 1
+!s100 Vd38L[@2alV?[7<iJLoF50
+R2
+IOJdIW8ZdYlbYDfodFNkN_0
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_de.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_de.v
+!i122 17
+L0 4 32
+R5
+r1
+!s85 0
+31
+Z20 !s108 1792564101.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_de.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_de.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_em
+R19
+!i10b 1
+!s100 i58?kQWQ]h=RH?AlznA@70
+R2
+ICoj1RHGk7]k>WhX3jZM@Z2
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_em.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_em.v
+!i122 18
+L0 4 26
+R5
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_em.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_em.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_fd
+R14
+!i10b 1
+!s100 ADIIo<HezPEF76;fIF<8?0
+R2
+IkXJoIlIhVl7BQj4_ZSG4=2
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_fd.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_fd.v
+!i122 3
+L0 4 20
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_fd.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_fd.v|
+!i113 1
+R7
+R8
+R9
+vpl_reg_mw
+R17
+!i10b 1
+!s100 WOdSgVHSginGR=L=:djZ22
+R2
+IGMHgjPX8QYJeTjf0oI[Sm3
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_mw.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_mw.v
+!i122 19
+L0 4 24
+R5
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_mw.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_mw.v|
+!i113 1
+R7
+R8
+R9
+vpl_riscv_cpu
+R14
+!i10b 1
+!s100 1^>X_9`UB`;oN?<]I1a2Z0
+R2
+I:D_e82AKN?e4cTSlkUH5:0
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v
+!i122 0
+L0 4 28
+R5
+r1
+!s85 0
+31
+!s108 1792564096.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v|
+!i113 1
+R7
+R16
+R9
+vreg_file
+R12
+!i10b 1
+!s100 =EeEJ:TaRd6_O?YYnIkR;2
+R2
+I`>eH=XG8z=;lE6gUjkW?j0
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v
+!i122 6
+L0 8 27
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v|
+!i113 1
+R7
+R8
+R9
+vreset_ff
+R12
+!i10b 1
+!s100 >;b:dIN?F0PSR=d_17OQU2
+R2
+I4B9B884oF@?Z^k^lc@dEl0
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reset_ff.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reset_ff.v
+!i122 5
+L0 4 16
+R5
+r1
+!s85 0
+31
+R13
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reset_ff.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reset_ff.v|
+!i113 1
+R7
+R8
+R9
+vriscv_cpu
+R14
+!i10b 1
+!s100 E3?VUalcMi^1LZeo`SVO62
+R2
+IUe^NP;5n4iM@SPBT1;f0l2
+R3
+R0
+R4
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v
+!i122 1
+L0 4 31
+R5
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v|
+!i113 1
+R7
+R16
+R9
+vtb
+!s110 1792564103
+!i10b 1
+!s100 54`52cD4]?;zGPCA;:63i2
+R2
+IY6;d_bh8HOo6nK7N8?UC51
+R3
+R0
+w1792537426
+8C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/.test/tb.v
+FC:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/.test/tb.v
+!i122 21
+L0 3 521
+R5
+r1
+!s85 0
+31
+!s108 1792564103.000000
+!s107 C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/.test|C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/.test/tb.v|
+!i113 1
+R7
+!s92 -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/.test
+R9

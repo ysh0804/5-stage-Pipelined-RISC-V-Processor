@@ -1,0 +1,674 @@
+Analysis & Synthesis report for pl_riscv_cpu
+Wed Oct 21 11:57:54 2026
+Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. Registers Removed During Synthesis
+  9. General Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux2:pcmux
+ 12. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux2:jalrmux
+ 13. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg
+ 14. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|adder:pcadd4
+ 15. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reg_file:rf
+ 16. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:fwdamux
+ 17. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:fwdbmux
+ 18. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:srcamux
+ 19. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux2:srcbmux
+ 20. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|alu:alu_i
+ 21. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|adder:pcaddbranch
+ 22. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:resultmux
+ 23. Parameter Settings for User Entity Instance: instr_mem:instrmem
+ 24. Parameter Settings for User Entity Instance: data_mem:datamem
+ 25. Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|alu:alu_i"
+ 26. Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|mux3:srcamux"
+ 27. Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|adder:pcadd4"
+ 28. Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|mux2:jalrmux"
+ 29. Post-Synthesis Netlist Statistics for Top Partition
+ 30. Elapsed Time Per Partition
+ 31. Analysis & Synthesis Messages
+ 32. Analysis & Synthesis Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                     ;
++------------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Wed Oct 21 11:57:54 2026       ;
+; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
+; Revision Name                      ; pl_riscv_cpu                                ;
+; Top-level Entity Name              ; pl_riscv_cpu                                ;
+; Family                             ; Cyclone IV E                                ;
+; Total logic elements               ; 5,226                                       ;
+;     Total combinational functions  ; 3,751                                       ;
+;     Dedicated logic registers      ; 2,150                                       ;
+; Total registers                    ; 2150                                        ;
+; Total pins                         ; 292                                         ;
+; Total virtual pins                 ; 0                                           ;
+; Total memory bits                  ; 0                                           ;
+; Embedded Multiplier 9-bit elements ; 0                                           ;
+; Total PLLs                         ; 0                                           ;
++------------------------------------+---------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; EP4CE22F17C6       ;                    ;
+; Top-level entity name                                            ; pl_riscv_cpu       ; pl_riscv_cpu       ;
+; Family name                                                      ; Cyclone IV E       ; Cyclone V          ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 12          ;
+; Maximum allowed            ; 8           ;
+;                            ;             ;
+; Average used               ; 1.01        ;
+; Maximum used               ; 8           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.3%      ;
+;     Processor 3            ;   0.2%      ;
+;     Processor 4            ;   0.1%      ;
+;     Processor 5            ;   0.1%      ;
+;     Processor 6            ;   0.1%      ;
+;     Processor 7            ;   0.1%      ;
+;     Processor 8            ;   0.1%      ;
++----------------------------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                                                             ;
++----------------------------------+-----------------+---------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                                   ; File Name with Absolute Path                                                                                                          ; Library ;
++----------------------------------+-----------------+---------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------+---------+
+; code/pl_riscv_cpu.v              ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v              ;         ;
+; code/riscv_cpu.v                 ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v                 ;         ;
+; code/instr_mem.v                 ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v                 ;         ;
+; code/data_mem.v                  ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/data_mem.v                  ;         ;
+; code/components/pl_reg_fd.v      ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_fd.v      ;         ;
+; code/components/branching_unit.v ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/branching_unit.v ;         ;
+; code/components/reset_ff.v       ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reset_ff.v       ;         ;
+; code/components/reg_file.v       ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v       ;         ;
+; code/components/mux3.v           ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux3.v           ;         ;
+; code/components/mux2.v           ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux2.v           ;         ;
+; code/components/main_decoder.v   ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/main_decoder.v   ;         ;
+; code/components/imm_extend.v     ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/imm_extend.v     ;         ;
+; code/components/datapath.v       ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v       ;         ;
+; code/components/controller.v     ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v     ;         ;
+; code/components/alu_decoder.v    ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu_decoder.v    ;         ;
+; code/components/alu.v            ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu.v            ;         ;
+; code/components/adder.v          ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/adder.v          ;         ;
+; code/components/hazard_unit.v    ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/hazard_unit.v    ;         ;
+; code/components/pl_reg_de.v      ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_de.v      ;         ;
+; code/components/pl_reg_em.v      ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_em.v      ;         ;
+; code/components/pl_reg_mw.v      ; yes             ; User Verilog HDL File                       ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_mw.v      ;         ;
+; code/rv32i_test.hex              ; yes             ; Auto-Found Hexadecimal (Intel-Format) File  ; C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/rv32i_test.hex              ;         ;
++----------------------------------+-----------------+---------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------+---------+
+
+
++---------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary             ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimated Total logic elements              ; 5,226     ;
+;                                             ;           ;
+; Total combinational functions               ; 3751      ;
+; Logic element usage by number of LUT inputs ;           ;
+;     -- 4 input functions                    ; 2713      ;
+;     -- 3 input functions                    ; 691       ;
+;     -- <=2 input functions                  ; 347       ;
+;                                             ;           ;
+; Logic elements by mode                      ;           ;
+;     -- normal mode                          ; 3596      ;
+;     -- arithmetic mode                      ; 155       ;
+;                                             ;           ;
+; Total registers                             ; 2150      ;
+;     -- Dedicated logic registers            ; 2150      ;
+;     -- I/O registers                        ; 0         ;
+;                                             ;           ;
+; I/O pins                                    ; 292       ;
+;                                             ;           ;
+; Embedded Multiplier 9-bit elements          ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; clk~input ;
+; Maximum fan-out                             ; 2150      ;
+; Total fan-out                               ; 20217     ;
+; Average fan-out                             ; 3.12      ;
++---------------------------------------------+-----------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                 ;
++------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-------------------------------------------------------------+--------------+--------------+
+; Compilation Hierarchy Node   ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                         ; Entity Name  ; Library Name ;
++------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-------------------------------------------------------------+--------------+--------------+
+; |pl_riscv_cpu                ; 3751 (68)           ; 2150 (0)                  ; 0           ; 0            ; 0       ; 0         ; 292  ; 0            ; |pl_riscv_cpu                                               ; pl_riscv_cpu ; work         ;
+;    |data_mem:datamem|        ; 520 (520)           ; 512 (512)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|data_mem:datamem                              ; data_mem     ; work         ;
+;    |instr_mem:instrmem|      ; 41 (41)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|instr_mem:instrmem                            ; instr_mem    ; work         ;
+;    |riscv_cpu:rvcpu|         ; 3122 (0)            ; 1638 (0)                  ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu                               ; riscv_cpu    ; work         ;
+;       |controller:c|         ; 24 (0)              ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|controller:c                  ; controller   ; work         ;
+;          |alu_decoder:ad|    ; 5 (5)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|controller:c|alu_decoder:ad   ; alu_decoder  ; work         ;
+;          |main_decoder:md|   ; 19 (19)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|controller:c|main_decoder:md  ; main_decoder ; work         ;
+;       |datapath:dp|          ; 3098 (91)           ; 1638 (0)                  ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp                   ; datapath     ; work         ;
+;          |adder:pcadd4|      ; 30 (30)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|adder:pcadd4      ; adder        ; work         ;
+;          |adder:pcaddbranch| ; 32 (32)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|adder:pcaddbranch ; adder        ; work         ;
+;          |alu:alu_i|         ; 490 (490)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_i         ; alu          ; work         ;
+;          |hazard_unit:hu|    ; 27 (27)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|hazard_unit:hu    ; hazard_unit  ; work         ;
+;          |imm_extend:ext|    ; 4 (4)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|imm_extend:ext    ; imm_extend   ; work         ;
+;          |mux2:srcbmux|      ; 28 (28)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux2:srcbmux      ; mux2         ; work         ;
+;          |mux3:fwdamux|      ; 65 (65)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:fwdamux      ; mux3         ; work         ;
+;          |mux3:fwdbmux|      ; 65 (65)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:fwdbmux      ; mux3         ; work         ;
+;          |mux3:resultmux|    ; 64 (64)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:resultmux    ; mux3         ; work         ;
+;          |mux3:srcamux|      ; 66 (66)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:srcamux      ; mux3         ; work         ;
+;          |pl_reg_de:plde|    ; 243 (243)           ; 186 (186)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde    ; pl_reg_de    ; work         ;
+;          |pl_reg_em:plem|    ; 137 (137)           ; 138 (138)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_em:plem    ; pl_reg_em    ; work         ;
+;          |pl_reg_fd:plfd|    ; 227 (227)           ; 90 (90)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd    ; pl_reg_fd    ; work         ;
+;          |pl_reg_mw:plmw|    ; 166 (166)           ; 168 (168)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_mw:plmw    ; pl_reg_mw    ; work         ;
+;          |reg_file:rf|       ; 1328 (1328)         ; 1024 (1024)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|reg_file:rf       ; reg_file     ; work         ;
+;          |reset_ff:pcreg|    ; 35 (35)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg    ; reset_ff     ; work         ;
++------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+-------------------------------------------------------------+--------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++----------------------------------------------------------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                                                                               ;
++-------------------------------------------------------------+--------------------------------------------------------------------+
+; Register name                                               ; Reason for Removal                                                 ;
++-------------------------------------------------------------+--------------------------------------------------------------------+
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|PCPlus4E[0]      ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|PCE[0]      ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|PCPlus4E[1]      ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|PCE[1]      ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_em:plem|PCPlus4M[0]      ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_em:plem|PCM[0]      ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_em:plem|PCPlus4M[1]      ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_em:plem|PCM[1]      ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|PCPlus4D[0]      ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|PCD[0]      ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|PCPlus4D[1]      ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|PCD[1]      ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[7,9]     ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[6]  ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[27,29]   ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[26] ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|InstrD[1]        ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|InstrD[0]   ;
+; riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|InstrD[27,29,31] ; Merged with riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|InstrD[26]  ;
+; Total Number of Removed Registers = 14                      ;                                                                    ;
++-------------------------------------------------------------+--------------------------------------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 2150  ;
+; Number of registers using Synchronous Clear  ; 66    ;
+; Number of registers using Synchronous Load   ; 30    ;
+; Number of registers using Asynchronous Clear ; 0     ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 1658  ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                     ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------------------+
+; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[10] ;
+; 3:1                ; 11 bits   ; 22 LEs        ; 22 LEs               ; 0 LEs                  ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[28] ;
+; 3:1                ; 94 bits   ; 188 LEs       ; 94 LEs               ; 94 LEs                 ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd|InstrD[11]  ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 32 LEs               ; 32 LEs                 ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|RD2E[30]    ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 32 LEs               ; 32 LEs                 ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|RD1E[28]    ;
+; 5:1                ; 30 bits   ; 90 LEs        ; 60 LEs               ; 30 LEs                 ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg|q[6]        ;
+; 5:1                ; 8 bits    ; 24 LEs        ; 16 LEs               ; 8 LEs                  ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[12] ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde|ImmExtE[1]  ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|data_mem:datamem|Mux56                                 ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:resultmux|y[9]        ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:srcamux|y[0]          ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_i|ShiftRight0      ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|data_mem:datamem|Selector7                             ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:fwdbmux|y[13]         ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|mux3:fwdamux|y[14]         ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_i|ShiftRight0      ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |pl_riscv_cpu|data_mem:datamem|Selector8                             ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; No         ; |pl_riscv_cpu|data_mem:datamem|Selector11                            ;
+; 16:1               ; 25 bits   ; 250 LEs       ; 250 LEs              ; 0 LEs                  ; No         ; |pl_riscv_cpu|data_mem:datamem|Mux23                                 ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 6 LEs                ; 0 LEs                  ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_i|ShiftRight0      ;
+; 11:1               ; 31 bits   ; 217 LEs       ; 155 LEs              ; 62 LEs                 ; No         ; |pl_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_i|Mux0             ;
+; 18:1               ; 7 bits    ; 84 LEs        ; 84 LEs               ; 0 LEs                  ; No         ; |pl_riscv_cpu|data_mem:datamem|Mux68                                 ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux2:pcmux ;
++----------------+-------+------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                       ;
++----------------+-------+------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                             ;
++----------------+-------+------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux2:jalrmux ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg ;
++----------------+-------+----------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                           ;
++----------------+-------+----------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                 ;
++----------------+-------+----------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|adder:pcadd4 ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reg_file:rf ;
++----------------+-------+-------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                        ;
++----------------+-------+-------------------------------------------------------------+
+; DATA_WIDTH     ; 32    ; Signed Integer                                              ;
++----------------+-------+-------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:fwdamux ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:fwdbmux ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:srcamux ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux2:srcbmux ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|alu:alu_i ;
++----------------+-------+-----------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                      ;
++----------------+-------+-----------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                            ;
++----------------+-------+-----------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|adder:pcaddbranch ;
++----------------+-------+-------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                              ;
++----------------+-------+-------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                    ;
++----------------+-------+-------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|mux3:resultmux ;
++----------------+-------+----------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                           ;
++----------------+-------+----------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                 ;
++----------------+-------+----------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: instr_mem:instrmem ;
++----------------+-------+----------------------------------------+
+; Parameter Name ; Value ; Type                                   ;
++----------------+-------+----------------------------------------+
+; DATA_WIDTH     ; 32    ; Signed Integer                         ;
+; ADDR_WIDTH     ; 32    ; Signed Integer                         ;
+; MEM_SIZE       ; 512   ; Signed Integer                         ;
++----------------+-------+----------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: data_mem:datamem ;
++----------------+-------+--------------------------------------+
+; Parameter Name ; Value ; Type                                 ;
++----------------+-------+--------------------------------------+
+; DATA_WIDTH     ; 32    ; Signed Integer                       ;
+; ADDR_WIDTH     ; 32    ; Signed Integer                       ;
+; AW             ; 4     ; Signed Integer                       ;
+; MEM_SIZE       ; 16    ; Signed Integer                       ;
++----------------+-------+--------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|alu:alu_i"                                              ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; zero ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------+
+; Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|mux3:srcamux" ;
++------+-------+----------+--------------------------------------------+
+; Port ; Type  ; Severity ; Details                                    ;
++------+-------+----------+--------------------------------------------+
+; d2   ; Input ; Info     ; Stuck at GND                               ;
++------+-------+----------+--------------------------------------------+
+
+
++----------------------------------------------------------------------+
+; Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|adder:pcadd4" ;
++----------+-------+----------+----------------------------------------+
+; Port     ; Type  ; Severity ; Details                                ;
++----------+-------+----------+----------------------------------------+
+; b[31..3] ; Input ; Info     ; Stuck at GND                           ;
+; b[1..0]  ; Input ; Info     ; Stuck at GND                           ;
+; b[2]     ; Input ; Info     ; Stuck at VCC                           ;
++----------+-------+----------+----------------------------------------+
+
+
++----------------------------------------------------------------------+
+; Port Connectivity Checks: "riscv_cpu:rvcpu|datapath:dp|mux2:jalrmux" ;
++-------+-------+----------+-------------------------------------------+
+; Port  ; Type  ; Severity ; Details                                   ;
++-------+-------+----------+-------------------------------------------+
+; d1[0] ; Input ; Info     ; Stuck at GND                              ;
++-------+-------+----------+-------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 292                         ;
+; cycloneiii_ff         ; 2150                        ;
+;     ENA               ; 1626                        ;
+;     ENA SCLR          ; 2                           ;
+;     ENA SCLR SLD      ; 30                          ;
+;     SCLR              ; 34                          ;
+;     plain             ; 458                         ;
+; cycloneiii_lcell_comb ; 3751                        ;
+;     arith             ; 155                         ;
+;         2 data inputs ; 29                          ;
+;         3 data inputs ; 126                         ;
+;     normal            ; 3596                        ;
+;         0 data inputs ; 1                           ;
+;         1 data inputs ; 1                           ;
+;         2 data inputs ; 316                         ;
+;         3 data inputs ; 565                         ;
+;         4 data inputs ; 2713                        ;
+;                       ;                             ;
+; Max LUT depth         ; 16.00                       ;
+; Average LUT depth     ; 6.97                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:10     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Processing started: Wed Oct 21 11:57:31 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off pl_riscv_cpu -c pl_riscv_cpu
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file code/pl_riscv_cpu.v
+    Info (12023): Found entity 1: pl_riscv_cpu File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/riscv_cpu.v
+    Info (12023): Found entity 1: riscv_cpu File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/instr_mem.v
+    Info (12023): Found entity 1: instr_mem File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/data_mem.v
+    Info (12023): Found entity 1: data_mem File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/data_mem.v Line: 14
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/pl_reg_fd.v
+    Info (12023): Found entity 1: pl_reg_fd File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_fd.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/branching_unit.v
+    Info (12023): Found entity 1: branching_unit File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/branching_unit.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/reset_ff.v
+    Info (12023): Found entity 1: reset_ff File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reset_ff.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/reg_file.v
+    Info (12023): Found entity 1: reg_file File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/mux4.v
+    Info (12023): Found entity 1: mux4 File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux4.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/mux3.v
+    Info (12023): Found entity 1: mux3 File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux3.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/mux2.v
+    Info (12023): Found entity 1: mux2 File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/mux2.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/main_decoder.v
+    Info (12023): Found entity 1: main_decoder File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/main_decoder.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/imm_extend.v
+    Info (12023): Found entity 1: imm_extend File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/imm_extend.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/datapath.v
+    Info (12023): Found entity 1: datapath File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/controller.v
+    Info (12023): Found entity 1: controller File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/alu_decoder.v
+    Info (12023): Found entity 1: alu_decoder File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu_decoder.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/alu.v
+    Info (12023): Found entity 1: alu File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/alu.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/adder.v
+    Info (12023): Found entity 1: adder File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/adder.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/hazard_unit.v
+    Info (12023): Found entity 1: hazard_unit File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/hazard_unit.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/pl_reg_de.v
+    Info (12023): Found entity 1: pl_reg_de File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_de.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/pl_reg_em.v
+    Info (12023): Found entity 1: pl_reg_em File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_em.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/pl_reg_mw.v
+    Info (12023): Found entity 1: pl_reg_mw File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/pl_reg_mw.v Line: 4
+Info (12127): Elaborating entity "pl_riscv_cpu" for the top level hierarchy
+Info (12128): Elaborating entity "riscv_cpu" for hierarchy "riscv_cpu:rvcpu" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v Line: 22
+Info (12128): Elaborating entity "controller" for hierarchy "riscv_cpu:rvcpu|controller:c" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v Line: 26
+Info (12128): Elaborating entity "main_decoder" for hierarchy "riscv_cpu:rvcpu|controller:c|main_decoder:md" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v Line: 20
+Info (12128): Elaborating entity "alu_decoder" for hierarchy "riscv_cpu:rvcpu|controller:c|alu_decoder:ad" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/controller.v Line: 22
+Info (12128): Elaborating entity "datapath" for hierarchy "riscv_cpu:rvcpu|datapath:dp" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/riscv_cpu.v Line: 32
+Info (12128): Elaborating entity "mux2" for hierarchy "riscv_cpu:rvcpu|datapath:dp|mux2:pcmux" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 49
+Info (12128): Elaborating entity "reset_ff" for hierarchy "riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 51
+Info (12128): Elaborating entity "adder" for hierarchy "riscv_cpu:rvcpu|datapath:dp|adder:pcadd4" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 52
+Info (12128): Elaborating entity "pl_reg_fd" for hierarchy "riscv_cpu:rvcpu|datapath:dp|pl_reg_fd:plfd" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 56
+Info (12128): Elaborating entity "reg_file" for hierarchy "riscv_cpu:rvcpu|datapath:dp|reg_file:rf" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 67
+Info (12128): Elaborating entity "imm_extend" for hierarchy "riscv_cpu:rvcpu|datapath:dp|imm_extend:ext" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 68
+Info (12128): Elaborating entity "pl_reg_de" for hierarchy "riscv_cpu:rvcpu|datapath:dp|pl_reg_de:plde" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 79
+Info (12128): Elaborating entity "mux3" for hierarchy "riscv_cpu:rvcpu|datapath:dp|mux3:fwdamux" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 83
+Info (12128): Elaborating entity "alu" for hierarchy "riscv_cpu:rvcpu|datapath:dp|alu:alu_i" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 92
+Info (12128): Elaborating entity "branching_unit" for hierarchy "riscv_cpu:rvcpu|datapath:dp|branching_unit:bu" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 94
+Info (12128): Elaborating entity "pl_reg_em" for hierarchy "riscv_cpu:rvcpu|datapath:dp|pl_reg_em:plem" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 104
+Info (12128): Elaborating entity "pl_reg_mw" for hierarchy "riscv_cpu:rvcpu|datapath:dp|pl_reg_mw:plmw" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 115
+Info (12128): Elaborating entity "hazard_unit" for hierarchy "riscv_cpu:rvcpu|datapath:dp|hazard_unit:hu" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/datapath.v Line: 125
+Info (12128): Elaborating entity "instr_mem" for hierarchy "instr_mem:instrmem" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v Line: 23
+Warning (10850): Verilog HDL warning at instr_mem.v(13): number of words (79) in memory file does not match the number of elements in the address range [0:511] File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v Line: 13
+Warning (10030): Net "instr_ram.data_a" at instr_mem.v(10) has no driver or initial value, using a default initial value '0' File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v Line: 10
+Warning (10030): Net "instr_ram.waddr_a" at instr_mem.v(10) has no driver or initial value, using a default initial value '0' File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v Line: 10
+Warning (10030): Net "instr_ram.we_a" at instr_mem.v(10) has no driver or initial value, using a default initial value '0' File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/instr_mem.v Line: 10
+Info (12128): Elaborating entity "data_mem" for hierarchy "data_mem:datamem" File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/pl_riscv_cpu.v Line: 24
+Info (276014): Found 1 instances of uninferred RAM logic
+    Info (276007): RAM logic "riscv_cpu:rvcpu|datapath:dp|reg_file:rf|reg_file_arr" is uninferred due to asynchronous read logic File: C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/code/components/reg_file.v Line: 16
+Warning (127007): Memory Initialization File or Hexadecimal (Intel-Format) File "C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/db/pl_riscv_cpu.ram0_instr_mem_8ff0214b.hdl.mif" contains "don't care" values -- overwriting them with 0s
+Info (286030): Timing-Driven Synthesis is running
+Info (144001): Generated suppressed messages file C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/output_files/pl_riscv_cpu.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 5584 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 67 input pins
+    Info (21059): Implemented 225 output pins
+    Info (21061): Implemented 5292 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 6 warnings
+    Info: Peak virtual memory: 4850 megabytes
+    Info: Processing ended: Wed Oct 21 11:57:54 2026
+    Info: Elapsed time: 00:00:23
+    Info: Total CPU time (on all processors): 00:00:38
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in C:/Users/rajya/Downloads/eYRC_26-27_Logic-Quest-main/eYRC_26-27_Logic-Quest-main/Task_2/pl_riscv_cpu/output_files/pl_riscv_cpu.map.smsg.
+
+

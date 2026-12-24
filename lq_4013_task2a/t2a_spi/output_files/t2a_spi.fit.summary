@@ -1,0 +1,16 @@
+Fitter Status : Successful - Tue Oct 20 16:57:28 2026
+Quartus Prime Version : 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+Revision Name : t2a_spi
+Top-level Entity Name : t2a_spi
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 55 / 22,320 ( < 1 % )
+    Total combinational functions : 47 / 22,320 ( < 1 % )
+    Dedicated logic registers : 37 / 22,320 ( < 1 % )
+Total registers : 37
+Total pins : 24 / 154 ( 16 % )
+Total virtual pins : 0
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

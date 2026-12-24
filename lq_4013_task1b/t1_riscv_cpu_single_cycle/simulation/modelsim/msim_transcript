@@ -1,0 +1,224 @@
+# Reading pref.tcl
+# do t1_riscv_cpu_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/t1_riscv_cpu.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:24 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/t1_riscv_cpu.v 
+# -- Compiling module t1_riscv_cpu
+# 
+# Top level modules:
+# 	t1_riscv_cpu
+# End time: 14:21:24 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/riscv_cpu.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:26 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/riscv_cpu.v 
+# -- Compiling module riscv_cpu
+# 
+# Top level modules:
+# 	riscv_cpu
+# End time: 14:21:26 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/data_mem.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:26 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/data_mem.v 
+# -- Compiling module data_mem
+# 
+# Top level modules:
+# 	data_mem
+# End time: 14:21:27 on Oct 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/reset_ff.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:27 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/reset_ff.v 
+# -- Compiling module reset_ff
+# 
+# Top level modules:
+# 	reset_ff
+# End time: 14:21:27 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/reg_file.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:27 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/reg_file.v 
+# -- Compiling module reg_file
+# 
+# Top level modules:
+# 	reg_file
+# End time: 14:21:27 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/mux3.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:27 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/mux3.v 
+# -- Compiling module mux3
+# 
+# Top level modules:
+# 	mux3
+# End time: 14:21:28 on Oct 04,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/mux2.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:28 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/mux2.v 
+# -- Compiling module mux2
+# 
+# Top level modules:
+# 	mux2
+# End time: 14:21:28 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/main_decoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:28 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/main_decoder.v 
+# -- Compiling module main_decoder
+# 
+# Top level modules:
+# 	main_decoder
+# End time: 14:21:28 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/imm_extend.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:29 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/imm_extend.v 
+# -- Compiling module imm_extend
+# 
+# Top level modules:
+# 	imm_extend
+# End time: 14:21:29 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/datapath.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:29 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/datapath.v 
+# -- Compiling module datapath
+# 
+# Top level modules:
+# 	datapath
+# End time: 14:21:29 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/controller.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:29 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/controller.v 
+# -- Compiling module controller
+# 
+# Top level modules:
+# 	controller
+# End time: 14:21:29 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/alu_decoder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:30 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/alu_decoder.v 
+# -- Compiling module alu_decoder
+# 
+# Top level modules:
+# 	alu_decoder
+# End time: 14:21:30 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/alu.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:30 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/alu.v 
+# -- Compiling module alu
+# 
+# Top level modules:
+# 	alu
+# End time: 14:21:30 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/adder.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:30 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/components/adder.v 
+# -- Compiling module adder
+# 
+# Top level modules:
+# 	adder
+# End time: 14:21:30 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/instr_mem.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:31 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/code/instr_mem.v 
+# -- Compiling module instr_mem
+# 
+# Top level modules:
+# 	instr_mem
+# End time: 14:21:31 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/.test {C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/.test/tb_1b.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:21:31 on Oct 04,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/.test" C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/.test/tb_1b.v 
+# -- Compiling module tb_1b
+# 
+# Top level modules:
+# 	tb_1b
+# End time: 14:21:31 on Oct 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb_1b
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb_1b 
+# Start time: 14:21:31 on Oct 04,2026
+# Loading work.tb_1b
+# Loading work.t1_riscv_cpu
+# Loading work.riscv_cpu
+# Loading work.controller
+# Loading work.main_decoder
+# Loading work.alu_decoder
+# Loading work.datapath
+# Loading work.reset_ff
+# Loading work.adder
+# Loading work.mux2
+# Loading work.reg_file
+# Loading work.imm_extend
+# Loading work.mux3
+# Loading work.alu
+# Loading work.instr_mem
+# Loading work.data_mem
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# 1. addi implementation is correct 
+# 2. andi implementation is correct 
+# 3. ori implementation is correct 
+# 4. slti implementation is correct 
+# 5. add implementation is correct 
+# 6. sub implementation is correct 
+# 7. slt implementation is correct 
+# 8. or implementation is correct 
+# 9. and implementation is correct 
+# 10. sw implementation is correct
+# 11. lw implementation is correct
+# 12. beq is executing
+# 12. beq is executing
+# 12. beq implementation is correct 
+# 13. lui implementation is correct 
+# 14. auipc implementation is correct 
+# 15. jalr implementation is correct 
+# Faulty Instructions =>           0
+# No errors encountered, congratulations!
+# ** Note: $stop    : C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/.test/tb_1b.v(63)
+#    Time: 265 ns  Iteration: 1  Instance: /tb_1b
+# Break in Task report_result at C:/Users/rajya/Downloads/eyantra/eYRC_26-27_Logic-Quest-main/Task_1/Task_1B/t1_riscv_cpu/.test/tb_1b.v line 63
+# End time: 14:25:42 on Oct 04,2026, Elapsed time: 0:04:11
+# Errors: 0, Warnings: 0
